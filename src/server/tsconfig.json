@@ -1,0 +1,7 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node", "@ragempcommunity/types-server"]
+  },
+  "include": ["./**/*.ts", "../shared/**/*.ts"]
+}
