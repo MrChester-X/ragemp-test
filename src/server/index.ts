@@ -1,3 +1,4 @@
+import './dev';
 import './spawn';
 
 mp.events.add('packagesLoaded', () => {
