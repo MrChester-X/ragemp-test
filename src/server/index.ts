@@ -1,3 +1,5 @@
+import './spawn';
+
 mp.events.add('packagesLoaded', () => {
   console.log('[server] Server started');
 });
