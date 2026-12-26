@@ -1,3 +1,4 @@
+import './delivery';
 import './dev';
 import './spawn';
 
@@ -8,5 +9,3 @@ mp.events.add('packagesLoaded', () => {
 mp.events.add('playerReady', (player) => {
   console.log(`[server] ${player.name} joined`);
 });
-
-export {};
